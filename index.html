@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Notebook App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>My Notes</h2>
+        <button id="newNoteBtn">+ New Note</button>
+        <input type="text" id="searchInput" placeholder="Search notes..." class="search-input">
+        <ul id="notesList"></ul>
+
+        <div class="dark-toggle">
+            <label>
+                <input type="checkbox" id="darkModeToggle">
+                Dark Mode
+            </label>
+        </div>
+    </div>
+
+    <!-- Main Editor -->
+    <div class="main">
+
+        <input type="text" id="noteTitle" placeholder="Note title..." class="title-input">
+
+        <div class="toolbar">
+            <button class="design" onclick="formatText('bold')">Bold</button>
+            <button class="design" onclick="formatText('italic')">Italic</button>
+            <button class="design" onclick="formatText('underline')">Underline</button>
+            <button class="design" onclick="formatText('formatBlock','h1')">Large</button>
+            <button class="design" onclick="formatText('formatBlock','h2')">Small</button>
+        </div>
+
+        <div id="editor" contenteditable="true" class="editor"></div>
+
+        <button id="saveBtn" class="save-btn">Save</button>
+        <button id="deleteBtn" class="delete-btn">Delete</button>
+    </div>
+
+</div>
+
+<div id="confirmModal" class="modal">
+    <div class="modal-content">
+        <p>Are you sure you want to delete this note?</p>
+        <div class="modal-actions">
+            <button id="cancelDelete">Cancel</button>
+            <button id="confirmDelete" class="danger-btn">Delete</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
