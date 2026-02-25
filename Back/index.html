@@ -12,20 +12,24 @@
     <!-- Sidebar -->
     <div class="sidebar">
         <h2>My Notes</h2>
-        <button id="newNoteBtn">+ New Note</button>
-        <input type="text" id="searchInput" placeholder="Search notes..." class="search-input">
-        <ul id="notesList"></ul>
 
-        <div class="dark-toggle">
+        <div class="newnote">
+            <button id="newNoteBtn">+ New Note</button>
+            <input type="text" id="searchInput" placeholder="Search notes..." class="search-input">
+             <div class="dark-toggle">
             <label>
                 <input type="checkbox" id="darkModeToggle">
                 Dark Mode
             </label>
         </div>
+        </div>
+       
     </div>
+    
 
     <!-- Main Editor -->
     <div class="main">
+        <ul id="notesList"></ul>
 
         <input type="text" id="noteTitle" placeholder="Note title..." class="title-input">
 

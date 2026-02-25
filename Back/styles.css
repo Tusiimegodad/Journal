@@ -6,20 +6,44 @@ body {
 .app {
     display: flex;
     height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
 }
 
 /* Sidebar */
 .sidebar {
-    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 98%;
+    height: 25%;
     background: black;
-    padding: 20px;
+    /* padding: 20px; */
     box-sizing: border-box;
     border-right: 1px solid #ccc;
     color: yellow;
 }
 
+.newnote{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+    padding-bottom: 1rem;
+    width: 70%;
+}
+
 .sidebar h2 {
-    margin-top: 0;
+    padding-top: 1rem;
+    margin-top: 3rem;
+    font-size: 2.5rem;
+    text-align: start;
+    /* border: 1px solid #ccc; */
+    width: 80%;
 }
 
 #notesList {
@@ -38,11 +62,22 @@ body {
 }
 
 .dark-toggle {
-    margin-top: 20px;
+    /* margin-top: 20px; */
 }
 
 .checkbox:active {
     background: red;
+}
+
+ul{
+    color: yellow;
+    height: 3rem;
+    border: 1px solid #ccc;
+    margin-right: 80%;
+    width: 20%;
+    height: 20%;
+    margin-top: 5%;
+    overflow: hidden;
 }
 
 /* Main Area */
@@ -50,7 +85,8 @@ body {
     flex: 1;
     padding: 20px;
     box-sizing: border-box;
-
+    width: 98%;
+    height: 70%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -61,15 +97,17 @@ body {
     width: 40%;
     padding: 8px;
     border-radius: 8px;
-    font-size: 18px;
+    font-size: 30px;
     margin-bottom: 10px;
     box-sizing: border-box;
+    margin-bottom: 2rem;
 }
 
 .toolbar button {
     margin-right: 5px;
     background: none;
     color: rgb(221, 39, 521);
+    font-size: 20px;
 }
 
 .design{
@@ -84,6 +122,7 @@ body {
     min-height: 300px;
     padding: 10px;
     margin-top: 10px;
+    min-height: 50%;
     width: 90%;
 }
 
@@ -265,7 +304,7 @@ body.dark .danger-btn:hover {
     padding: 5px;
     border-radius: 8px;
     border: 1px solid #ddd;
-    margin-bottom: 10px;
+    margin-bottom: 1rem;
     outline: none;
     max-width: 90%;
 }
