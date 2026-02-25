@@ -14,7 +14,7 @@
         <h2>My Notes</h2>
 
         <div class="newnote">
-            <button id="newNoteBtn">+ New Note</button>
+            <button class="nn-btn" id="newNoteBtn">+ New Note</button>
             <input type="text" id="searchInput" placeholder="Search notes..." class="search-input">
              <div class="dark-toggle">
             <label>
@@ -28,23 +28,26 @@
     
 
     <!-- Main Editor -->
-    <div class="main">
+     <div class="container">
         <ul id="notesList"></ul>
+    
+        <div class="main">
 
-        <input type="text" id="noteTitle" placeholder="Note title..." class="title-input">
+            <input type="text" id="noteTitle" placeholder="Note title..." class="title-input">
 
-        <div class="toolbar">
-            <button class="design" onclick="formatText('bold')">Bold</button>
-            <button class="design" onclick="formatText('italic')">Italic</button>
-            <button class="design" onclick="formatText('underline')">Underline</button>
-            <button class="design" onclick="formatText('formatBlock','h1')">Large</button>
-            <button class="design" onclick="formatText('formatBlock','h2')">Small</button>
+            <div class="toolbar">
+                <button class="design" onclick="formatText('bold')">Bold</button>
+                <button class="design" onclick="formatText('italic')">Italic</button>
+                <button class="design" onclick="formatText('underline')">Underline</button>
+                <button class="design" onclick="formatText('formatBlock','h1')">Large</button>
+                <button class="design" onclick="formatText('formatBlock','h2')">Small</button>
+            </div>
+
+            <div id="editor" contenteditable="true" class="editor"></div>
+
+            <button id="saveBtn" class="save-btn">Save</button>
+            <button id="deleteBtn" class="delete-btn">Delete</button>
         </div>
-
-        <div id="editor" contenteditable="true" class="editor"></div>
-
-        <button id="saveBtn" class="save-btn">Save</button>
-        <button id="deleteBtn" class="delete-btn">Delete</button>
     </div>
 
 </div>
