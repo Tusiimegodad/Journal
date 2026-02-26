@@ -113,7 +113,7 @@ ul{
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    right: 3%
+    right: 3%;
 }
 
 .title-input {
@@ -147,6 +147,13 @@ ul{
     margin-top: 10px;
     min-height: 40%;
     width: 105%;
+
+    font-size: 16px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    white-space: pre-wrap;      /* keeps line breaks */
+    word-break: break-word;     /* prevents long words breaking layout */
 }
 
 .save-btn {
@@ -178,16 +185,6 @@ body.dark #notesList li:hover {
 
 
 /* ---------- Buttons Default (Light Mode) ---------- */
-
-/* button {
-    padding: 6px 12px;
-    border: none;
-    cursor: pointer;
-    background-color: #e0e0e0;
-    color: #000;
-    border-radius: 4px;
-    transition: 0.2s;
-} */
 
 button:hover {
     background-color: #d5d5d5;
